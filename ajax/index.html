@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookStore - AJAX</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="logo">BookStore</h1>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="../catalog/catalog.html">Каталог</a></li>
+          <li><a href="../delivery/delivery.html">Доставка і оплата</a></li>
+          <li><a href="../lb3/lb3.html">Форма</a></li>
+          <li><a class="active" href="index.html">AJAX</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-title">
+      <h2>Книги з вебсервера</h2>
+    </section>
+
+    <form class="filters" id="filterForm">
+      <div class="filter-item">
+        <label for="subject">Тема</label>
+        <select id="subject" name="subject">
+          <option value="fiction">Художня література</option>
+          <option value="fantasy">Фентезі</option>
+          <option value="detective">Детектив</option>
+          <option value="history">Історія</option>
+          <option value="science">Наука</option>
+          <option value="programming">Програмування</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <label for="limit">Кількість</label>
+        <select id="limit" name="limit">
+          <option value="6">6 книг</option>
+          <option value="12" selected>12 книг</option>
+          <option value="18">18 книг</option>
+          <option value="24">24 книги</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <label for="sort">Сортування</label>
+        <select id="sort" name="sort">
+          <option value="new">Новіші</option>
+          <option value="old">Старіші</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <label for="view">Вигляд</label>
+        <select id="view" name="view">
+          <option value="cards">Картки</option>
+          <option value="list">Список</option>
+        </select>
+      </div>
+    </form>
+
+    <p class="status" id="status">Завантаження даних...</p>
+    <section class="products cards-view" id="products"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

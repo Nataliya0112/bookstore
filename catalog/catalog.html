@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookStore - Каталог</title>
+  <link rel="stylesheet" href="catalog.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="logo">BookStore</h1>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="../index.html">Головна</a></li>
+          <li><a class="active" href="catalog.html">Каталог</a></li>
+          <li><a href="../delivery/delivery.html">Доставка і оплата</a></li>
+          <li><a href="../lb3/lb3.html">Форма</a></li>
+          <li><a href="../ajax/index.html">AJAX</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-title">
+      <h2>Каталог</h2>
+    </section>
+
+    <section class="filters" aria-label="Фільтрація каталогу за автором">
+      <div class="filter-item filter-item-wide">
+        <label for="authorFilter">Пошук за автором</label>
+        <input id="authorFilter" type="text" placeholder="Наприклад: Джордж Орвелл" />
+      </div>
+
+      <button id="clearFilters" type="button">Скинути</button>
+    </section>
+
+    <section class="cards-grid">
+      <article class="book-card" data-author="Джеймс Клір">
+        <img src="../images/book1.jpg" alt="Обкладинка книги 1" />
+        <div class="card-content">
+          <h3>Атомні звички</h3>
+          <p class="author">Автор: Джеймс Клір</p>
+          <p class="price">Ціна: 420 грн</p>
+          <p>Практичний посібник про те, як маленькі щоденні дії змінюють життя.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Джордж Орвелл">
+        <img src="../images/book2.jpg" alt="Обкладинка книги 2" />
+        <div class="card-content">
+          <h3>1984</h3>
+          <p class="author">Автор: Джордж Орвелл</p>
+          <p class="price">Ціна: 310 грн</p>
+          <p>Класична антиутопія про тотальний контроль, свободу та правду.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Михайло Булгаков">
+        <img src="../images/book3.jpg" alt="Обкладинка книги 3" />
+        <div class="card-content">
+          <h3>Майстер і Маргарита</h3>
+          <p class="author">Автор: Михайло Булгаков</p>
+          <p class="price">Ціна: 355 грн</p>
+          <p>Роман з елементами сатири, філософії та містики.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Френк Герберт">
+        <img src="../images/book4.jpg" alt="Обкладинка книги 4" />
+        <div class="card-content">
+          <h3>Дюна</h3>
+          <p class="author">Автор: Френк Герберт</p>
+          <p class="price">Ціна: 480 грн</p>
+          <p>Масштабна наукова фантастика про владу, екологію та майбутнє людства.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Ювал Ной Харарі">
+        <img src="../images/book5.jpg" alt="Обкладинка книги 5" />
+        <div class="card-content">
+          <h3>Сапієнс</h3>
+          <p class="author">Автор: Ювал Ной Харарі</p>
+          <p class="price">Ціна: 390 грн</p>
+          <p>Огляд історії людства від первісних часів до сучасності.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Ден Браун">
+        <img src="../images/book6.jpg" alt="Обкладинка книги 6" />
+        <div class="card-content">
+          <h3>Код да Вінчі</h3>
+          <p class="author">Автор: Ден Браун</p>
+          <p class="price">Ціна: 340 грн</p>
+          <p>Детективний трилер з історичними загадками та динамічним сюжетом.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Джордж Орвелл">
+        <img src="https://covers.openlibrary.org/b/isbn/9780451526342-L.jpg" alt="Обкладинка книги Колгосп тварин" loading="lazy" />
+        <div class="card-content">
+          <h3>Колгосп тварин</h3>
+          <p class="author">Автор: Джордж Орвелл</p>
+          <p class="price">Ціна: 280 грн</p>
+          <p>Гостра політична сатира про владу, пропаганду та суспільство.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Ден Браун">
+        <img src="https://covers.openlibrary.org/b/isbn/9780743493468-L.jpg" alt="Обкладинка книги Ангели і демони" loading="lazy" />
+        <div class="card-content">
+          <h3>Ангели і демони</h3>
+          <p class="author">Автор: Ден Браун</p>
+          <p class="price">Ціна: 360 грн</p>
+          <p>Перший роман про Роберта Ленгдона з напруженим розслідуванням у Римі.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Ювал Ной Харарі">
+        <img src="https://covers.openlibrary.org/b/isbn/9780062464316-L.jpg" alt="Обкладинка книги Homo Deus" loading="lazy" />
+        <div class="card-content">
+          <h3>Homo Deus</h3>
+          <p class="author">Автор: Ювал Ной Харарі</p>
+          <p class="price">Ціна: 430 грн</p>
+          <p>Роздуми про майбутнє людства, технології та нові етичні виклики.</p>
+        </div>
+      </article>
+
+      <article class="book-card" data-author="Френк Герберт">
+        <img src="https://covers.openlibrary.org/b/isbn/9780441172696-L.jpg" alt="Обкладинка книги Месія Дюни" loading="lazy" />
+        <div class="card-content">
+          <h3>Месія Дюни</h3>
+          <p class="author">Автор: Френк Герберт</p>
+          <p class="price">Ціна: 410 грн</p>
+          <p>Продовження культової саги про наслідки влади та релігійного впливу.</p>
+        </div>
+      </article>
+    </section>
+
+    <p id="emptyState" class="empty-state" hidden>За вашим запитом нічого не знайдено.</p>
+  </main>
+
+  <script src="catalog.js"></script>
+</body>
+</html>

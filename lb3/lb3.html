@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookStore - Лабораторна робота 3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="logo">BookStore</h1>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="../catalog/catalog.html">Каталог</a></li>
+          <li><a href="../delivery/delivery.html">Доставка і оплата</a></li>
+          <li><a class="active" href="lb3.html">Форма</a></li>
+          <li><a href="../ajax/index.html">AJAX</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-title" id="pageTitleSection">
+      <p class="label">Форма BookStore</p>
+      <h2>Заявка на підбір книжки</h2>
+      <p>
+        Заповніть форму, щоб отримати персональну книжкову рекомендацію та бажаний спосіб отримання замовлення.
+      </p>
+    </section>
+
+    <section class="form-layout" id="formSection">
+      <form class="book-form" id="bookForm" novalidate>
+        <div class="form-field">
+          <label for="customerName">Ім'я та прізвище</label>
+          <input id="customerName" name="customerName" type="text" placeholder="Наприклад: Олена Коваль" />
+          <span class="error-message" id="customerNameError"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="city">Місто</label>
+          <input id="city" name="city" type="text" placeholder="Наприклад: Дрогобич" />
+          <span class="error-message" id="cityError"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="genre">Улюблений жанр</label>
+          <select id="genre" name="genre">
+            <option value="">Оберіть жанр</option>
+            <option value="classic">Класика</option>
+            <option value="fantasy">Фентезі</option>
+            <option value="detective">Детектив</option>
+            <option value="science">Науково-популярна</option>
+          </select>
+          <span class="error-message" id="genreError"></span>
+        </div>
+
+        <fieldset class="choice-group">
+          <legend>Формат книги</legend>
+          <label>
+            <input type="radio" name="format" value="Паперова книга" />
+            Паперова книга
+          </label>
+          <label>
+            <input type="radio" name="format" value="Електронна книга" />
+            Електронна книга
+          </label>
+          <label>
+            <input type="radio" name="format" value="Аудіокнига" />
+            Аудіокнига
+          </label>
+          <span class="error-message" id="formatError"></span>
+        </fieldset>
+
+        <fieldset class="choice-group">
+          <legend>Додаткові опції</legend>
+          <label>
+            <input type="checkbox" name="extras" value="Подарункове пакування" />
+            Подарункове пакування
+          </label>
+          <label>
+            <input type="checkbox" name="extras" value="Закладка" />
+            Закладка
+          </label>
+          <label>
+            <input type="checkbox" name="extras" value="Листівка з побажанням" />
+            Листівка з побажанням
+          </label>
+        </fieldset>
+
+        <button class="submit-btn" type="submit">Надіслати заявку</button>
+      </form>
+
+      <aside class="recommendation" id="recommendation">
+        <img id="genreImage" src="../images/banner.jpg" alt="Книжкова рекомендація" />
+        <div>
+          <h3 id="genreTitle">Оберіть жанр</h3>
+          <p id="genreDescription">Після вибору жанру тут з'явиться рекомендована книжка з каталогу BookStore.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="result-card" id="resultCard" hidden>
+      <h2>Заявку прийнято</h2>
+      <div id="resultData"></div>
+    </section>
+  </main>
+
+  <script src="form.js"></script>
+</body>
+</html>
